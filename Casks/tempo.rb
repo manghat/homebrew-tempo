@@ -1,6 +1,6 @@
 cask "tempo" do
-  version "0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  version "2.0"
+  sha256 "53cac8cbde22746064c2ef5385a59c9af9ececcb611406d1c418e8c50855e23c"
   url "https://github.com/manghat/tempo/releases/download/v#{version}/Tempo.zip"
   name "Tempo"
   desc "Timer you drive with plain text: write your day, it runs itself"
